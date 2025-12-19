@@ -1,0 +1,5 @@
+# model checkpoints / weights
+checkpoints/
+*.pt
+*.pth
+*.onnx

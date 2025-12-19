@@ -1,0 +1,6 @@
+albumentations==2.0.8
+opencv-python
+torch
+torchvision
+numpy
+Pillow
